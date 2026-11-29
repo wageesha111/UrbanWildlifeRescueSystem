@@ -87,22 +87,22 @@ public class RescueSystem {
     private static void showMenu() {
         System.out.println();
         System.out.println(" MAIN MENU ");
-        printMenuLine(1, "[Reporter]", "Report an incident");
-        printMenuLine(2, "[Coordinator/Team]", "View incidents");
-        printMenuLine(3, "[Coordinator]", "Register a rescue team");
-        printMenuLine(4, "[Coordinator]", "View rescue teams");
-        printMenuLine(5, "[Coordinator]", "Search available teams for an incident");
-        printMenuLine(6, "[Coordinator]", "Assign a rescue team");
-        printMenuLine(7, "[Rescue Team]", "Update incident status");
-        printMenuLine(8, "[Coordinator]", "Generate rescue report");
-        printMenuLine(9, "[Concurrency]", "Process multiple incoming reports");
-        printMenuLine(10, "[Concurrency]", "Calculate priorities concurrently");
-        printMenuLine(11, "[Concurrency]", "Search teams for all pending incidents");
+        printMenuLine(1, "Report an incident");
+        printMenuLine(2, "View incidents");
+        printMenuLine(3, "Register a rescue team");
+        printMenuLine(4, "View rescue teams");
+        printMenuLine(5, "Search available teams for an incident");
+        printMenuLine(6, "Assign a rescue team");
+        printMenuLine(7, "Update incident status");
+        printMenuLine(8, "Generate rescue report");
+        printMenuLine(9, "Process multiple incoming reports");
+        printMenuLine(10, "Calculate priorities concurrently");
+        printMenuLine(11, "Search teams for all pending incidents");
         System.out.println(" 0. Exit");
     }
 
-    private static void printMenuLine(int number, String role, String text) {
-        System.out.printf("%2d. %-19s %s%n", number, role, text);
+    private static void printMenuLine(int number, String text) {
+        System.out.printf("%2d. %s%n", number, text);
     }
 
 
