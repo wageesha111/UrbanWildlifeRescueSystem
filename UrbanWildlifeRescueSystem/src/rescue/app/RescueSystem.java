@@ -1,32 +1,3 @@
-/*
- *
- * Student Name : [Your full name]
- * RGU ID       : [Your RGU ID]
- *
- * PROJECT STRUCTURE (src folder)
- *   rescue.app        - RescueSystem (main class, console menu)
- *   rescue.model      - Animal (abstract), Bird, Reptile, Mammal, Equipment, RescueIncident,
- *                       RescueTeam and the enums Condition, PriorityLevel, IncidentStatus, TeamStatus
- *   rescue.service    - RescueCoordinator, PriorityCalculator, TeamMatcher, IncidentManager,
- *                       ReportProcessor (thread), Validator
- *   rescue.io         - FileManager (CSV and report files), AppLogger
- *   rescue.exceptions - RescueException and its sub classes
- *
- * HOW TO RUN (from the project folder, Java 8 or later)
- *   Windows : dir /s /b src\*.java > sources.txt
- *             javac -d out @sources.txt
- *             java -cp out rescue.app.RescueSystem
- *   Linux/Mac: javac -d out $(find src -name "*.java")
- *              java -cp out rescue.app.RescueSystem
- *   (or open the folder in IntelliJ / Eclipse / NetBeans and run RescueSystem)
- *
- * FILES USED (created in the folder where the program is started)
- *   incidents.csv      - all incidents (loaded at start, saved after every change)
- *   teams.csv          - all rescue teams (loaded at start, saved after every change)
- *   rescue_report.txt  - report of completed and pending incidents
- *   rescue_system.log  - simple log of what the system did
- * If incidents.csv or teams.csv does not exist, a small sample file is created.
- */
 package rescue.app;
 
 import java.util.ArrayList;
@@ -263,7 +234,7 @@ public class RescueSystem {
 
     /** Use case: Report Incident. */
     private static void reportIncident() {
-        System.out.println("\n--- Report an Incident ---");
+        System.out.println("\n Report an Incident ");
         String type = askUntilValid("Animal type (bird/reptile/mammal): ", "animalType");
         String condition = askUntilValid("Condition (injured/trapped/displaced/abandoned): ", "condition");
         String count = askUntilValid("Number of animals: ", "count");
@@ -302,7 +273,7 @@ public class RescueSystem {
     }
 
     private static void registerTeam() {
-        System.out.println("\n--- Register a Rescue Team ---");
+        System.out.println("\n Register a Rescue Team ");
         String id = askUntilValid("Team ID (e.g. T05): ", "teamId");
         String members = askUntilValid("Team members, separated by commas: ", "teamMembers");
         String animals = askUntilValid("Animal categories handled (bird, reptile, mammal): ", "teamAnimalTypes");
