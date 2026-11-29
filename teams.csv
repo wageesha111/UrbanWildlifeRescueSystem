@@ -1,0 +1,8 @@
+teamId,members,animalTypes,skills,equipment,status,maxIncidents,currentWorkload
+T01,Nimal|Kasun,bird|mammal,first aid|extraction,animal carrier|climbing equipment,ASSIGNED,2,2
+T02,Sanduni|Ruwan|Dilini,reptile|mammal,extraction|relocation,snake hook|animal carrier,AVAILABLE,2,0
+T03,Amali|Tharindu,bird,first aid|animal care|relocation,animal carrier|net,AVAILABLE,3,0
+T04,Pasan|Chamodi,mammal|reptile|bird,extraction|first aid,climbing equipment|net|animal carrier,UNAVAILABLE,2,0
+T05,nethika|tharuhi|himasha,mammal,extraction,climbing equipment,ASSIGNED,2,1
+T06,nipun|malsha|thasith,mammal,first aid|extraction,,AVAILABLE,1,0
+T09,Nimal|Kamal|Amara|Nayana,bird,first aid,animal carrier,ASSIGNED,2,1
