@@ -123,16 +123,16 @@ public class Validator {
     /** Team ID must be 2-10 letters or digits */
     public static String teamId(String text) throws InvalidTeamException {
         String t = clean(text);
-        boolean valid = t.length() >= 2 && t.length() <= 10;
-        for (int i = 0; i < t.length(); i++) {
-            if (!Character.isLetterOrDigit(t.charAt(i))) {
+        boolean valid = t.length() >= 2 && t.length() <= 4 && t.charAt(0) == 'T';
+        for (int i = 1; i < t.length(); i++) {
+            if (!Character.isDigit(t.charAt(i))) {
                 valid = false;
             }
         }
         if (!valid) {
-            throw new InvalidTeamException("Team ID must be 2-10 letters or digits (e.g. T05).");
+            throw new InvalidTeamException("Team ID must be the letter T followed by 1-3 digits (e.g. T05)");
         }
-        return t.toUpperCase();
+        return t;
     }
 
     public static List<String> teamMembers(String text) throws InvalidTeamException {
