@@ -120,9 +120,9 @@ public class Validator {
 
     // ----- team validation -----
 
-    /** Team ID must be 2-10 letters or digits */
+    /** Team ID must be the letter T followed by 1-3 digits (e.g. T05) */
     public static String teamId(String text) throws InvalidTeamException {
-        String t = clean(text);
+        String t = clean(text).toUpperCase();
         boolean valid = t.length() >= 2 && t.length() <= 4 && t.charAt(0) == 'T';
         for (int i = 1; i < t.length(); i++) {
             if (!Character.isDigit(t.charAt(i))) {
